@@ -1,0 +1,7 @@
+isbn,titulo,autor,precioCatalogo,disponible,tipo,atributoExtra
+
+1001,El nombre del viento,Patrick Rothfuss,22.5,true,Fisico,662
+1002,Dune,Frank Herbert,19.9,true,Fisico,412
+1003,Fundacion,Isaac Asimov,15.0,false,Digital,3.4
+1004,Neuromante,William Gibson,12.5,true,Digital,2.1
+1005,1984,George Orwell,10.0,true,Fisico,328
